@@ -1,0 +1,9 @@
+# Ignore large dataset
+data/raw_assistments_2012.csv
+
+# Ignore model files
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
