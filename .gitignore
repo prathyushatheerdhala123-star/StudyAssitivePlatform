@@ -7,3 +7,5 @@ data/raw_assistments_2012.csv
 # Ignore Python cache
 __pycache__/
 *.pyc
+data/
+*.csv
